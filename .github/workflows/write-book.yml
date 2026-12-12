@@ -5,8 +5,6 @@ name: Book Writing
 # never rate-limits us. Pushing to main auto-deploys GitHub Pages.
 
 on:
-  schedule:
-    - cron: "0 5 */3 * *"
   workflow_dispatch:
 
 permissions:
